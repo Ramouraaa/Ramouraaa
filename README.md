@@ -1,20 +1,8 @@
-Hey! I'm Ramon Moura 👋
+## Hey! I'm Ramon Moura 👋
 
 Aspiring Back-End Developer | Java Enthusiast
 
-I'm a developer in continuous learning, currently focusing on Java and Database Development.
-
 My goal is to become a skilled Back-End Developer, building efficient, scalable and well-structured applications.
-
-🚀 Currently Learning
-
-☕ Java Programming
-
-🗄️ Database Fundamentals and SQL
-
-🧠 Object-Oriented Programming
-
-🏗️ Back-End Development Concepts
 
 🛠️ Technologies & Tools
 
@@ -23,8 +11,6 @@ My goal is to become a skilled Back-End Developer, building efficient, scalable 
 </p>
 
 🎯 My Goals
-
-Deepen my knowledge of Java.
 
 Master relational databases and SQL.
 
